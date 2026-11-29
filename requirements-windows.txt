@@ -1,0 +1,11 @@
+# Python 3.11+ on Windows (3.10-3.12 recommended; proc-tap has prebuilt wheels for 3.10-3.14).
+PySide6
+numpy
+psutil
+Pillow
+proc-tap
+winrt-runtime
+winrt-Windows.Media.Control
+winrt-Windows.Foundation
+winrt-Windows.Foundation.Collections
+winrt-Windows.Storage.Streams
